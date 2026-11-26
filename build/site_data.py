@@ -50,13 +50,16 @@ AREAS = [
 ]
 
 TESTIMONIALS = [
+    dict(quote="He was a huge hit with the crowd. His magic was interactive, surprising, and kept everyone engaged from start to finish. Guests of all ages were laughing and trying to figure out how he did his tricks. We'd gladly book him again.",
+         name="Jenna S.", event="Long-term care family Christmas party", town="", date="November 2026"),
     dict(quote="Absolutely amazing! From start to finish, Tripp was fantastic and created the perfect atmosphere for our event! His talent and ability to keep everyone entertained made the experience truly memorable. I would highly recommend Tripp to anyone looking for incredible entertainment.",
          name="Debbie P.", event="Google review", town="", date="October 2026"),
-    dict(quote="He moved through the crowd effortlessly, entertaining families one by one.",
+    dict(quote="A huge thank you to Tripp for coming out and doing some amazing magic acts for our seniors and day care! We all enjoyed being dazzled in amazement.",
+         name="Christine M.", event="Seniors and day care show", town="", date="August 2026"),
+    dict(quote="An absolute hit at our Family BBQ. He moved through the crowd effortlessly, entertaining families one by one and keeping every age group fully engaged. Truly a standout performer.",
          name="Yolanda K.", event="Family BBQ", town="Radville, SK", date="July 2026"),
-    dict(quote="Fun, unique.", name="Kaitlyn S.", event="Birthday gathering for 10", town="", date="January 2025"),
-    dict(quote="Thank you for doing some amazing magic acts.", name="Christine M.",
-         event="Seniors and day care show", town="", date="August 2026"),
+    dict(quote="We hired Tripp for a small birthday gathering of 10 and he blew us away! He kept us all entertained the entire time. Such a fun, unique experience. Highly recommend!",
+         name="Kaitlyn S.", event="Birthday gathering for 10", town="", date="January 2025"),
 ]
 
 CLIENTS = ["Capital GMC", "John Deere", "eXp Realty", "Conexus Arts Centre", "Regina Public Library"]
