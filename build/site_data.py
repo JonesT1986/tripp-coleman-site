@@ -52,6 +52,8 @@ AREAS = [
 TESTIMONIALS = [
     dict(quote="He was a huge hit with the crowd. His magic was interactive, surprising, and kept everyone engaged from start to finish. Guests of all ages were laughing and trying to figure out how he did his tricks. We'd gladly book him again.",
          name="Jenna S.", event="Long-term care family Christmas party", town="", date="November 2026"),
+    dict(quote="Fantastic show! The kids had an absolute blast. Very entertaining, engaging, and full of laughs. A great experience for the little ones. Highly recommend!",
+         name="Lance J.", event="Google review", town="", date="November 2026"),
     dict(quote="Absolutely amazing! From start to finish, Tripp was fantastic and created the perfect atmosphere for our event! His talent and ability to keep everyone entertained made the experience truly memorable. I would highly recommend Tripp to anyone looking for incredible entertainment.",
          name="Debbie P.", event="Google review", town="", date="October 2026"),
     dict(quote="A huge thank you to Tripp for coming out and doing some amazing magic acts for our seniors and day care! We all enjoyed being dazzled in amazement.",
