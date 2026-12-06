@@ -50,6 +50,10 @@ AREAS = [
 ]
 
 TESTIMONIALS = [
+    dict(quote="Blew my mind, tricks I've never seen online, can't explain how anything was done. Truly amazing stuff.",
+         name="Madelynn B.", event="Google review", town="", date="December 2026"),
+    dict(quote="Was confident that I could catch the misdirect, left absolutely astounded!",
+         name="Samuel R.", event="Google review", town="", date="December 2026"),
     dict(quote="He was a huge hit with the crowd. His magic was interactive, surprising, and kept everyone engaged from start to finish. Guests of all ages were laughing and trying to figure out how he did his tricks. We'd gladly book him again.",
          name="Jenna S.", event="Long-term care family Christmas party", town="", date="November 2026"),
     dict(quote="Fantastic show! The kids had an absolute blast. Very entertaining, engaging, and full of laughs. A great experience for the little ones. Highly recommend!",
