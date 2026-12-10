@@ -50,6 +50,8 @@ AREAS = [
 ]
 
 TESTIMONIALS = [
+    dict(quote="We hired TrippMagic for our Christmas Party. His performance was fantastic! His up-close magic was amazing and definitely had us all wondering \"how did he do that\". If you are looking for something different and fun for your next company event, I highly recommend hiring TrippMagic for your next event!",
+         name="Jaylene G.", event="Google review", town="", date="December 2026"),
     dict(quote="Blew my mind, tricks I've never seen online, can't explain how anything was done. Truly amazing stuff.",
          name="Madelynn B.", event="Google review", town="", date="December 2026"),
     dict(quote="Was confident that I could catch the misdirect, left absolutely astounded!",
