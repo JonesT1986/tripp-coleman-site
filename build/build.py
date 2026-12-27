@@ -192,12 +192,29 @@ def cta_band(text="Ready to book the impossible?"):
     return f'''<section class="cta-band"><div class="wrap"><h2>{text}</h2><div class="ctas">
 <a class="btn btn-primary" href="/contact/">Check availability</a><a class="btn btn-ghost" href="tel:{PHONE_E164}">Call {PHONE}</a></div></div></section>'''
 
-def testimonials_html():
+def testimonials_html(names=None):
     q = ""
-    for t in TESTIMONIALS:
+    for t in [x for x in TESTIMONIALS if names is None or x["name"] in names]:
         meta = " · ".join(x for x in [t["name"], t["event"], t["town"], t["date"]] if x)
         q += f'<blockquote><p>&ldquo;{esc(t["quote"])}&rdquo;</p><cite>{esc(meta)}</cite></blockquote>'
     return q
+
+# Real reviews that fit each page, by reviewer name (they must exist in TESTIMONIALS).
+PAGE_REVIEWS = {
+    "magician-regina": ["Alayna B.", "Samuel R.", "Debbie P."],
+    "corporate-event-magician-regina": ["Jaylene G.", "Debbie P."],
+    "birthday-party-magician-regina": ["Lance J.", "Kaitlyn S."],
+    "private-party-community-event-magician-regina": ["Alayna B.", "Yolanda K.", "Jenna S."],
+}
+
+def page_reviews(slug):
+    names = PAGE_REVIEWS.get(slug)
+    if not names:
+        return ""
+    known = {x["name"] for x in TESTIMONIALS}
+    assert set(names) <= known, f"unknown reviewer on {slug}: {set(names) - known}"
+    return ('<section class="block reviews"><div class="wrap"><div class="eyebrow">What people say</div><h2 class="sec-h">Reviews of Tripp</h2><div class="quotes">'
+            + testimonials_html(names) + '</div></div></section>')
 
 def page_hero(crumbs, eyebrow, h1, answer, img, alt, facts=None):
     f = ""
@@ -246,7 +263,7 @@ for slug, p in SERVICE_PAGES.items():
            + header() + '<main id="main">'
            + page_hero(crumbs, "Tripp Coleman · " + s["label"], p["h1"], p["answer"], s["img"], s["alt"], p["facts"])
            + f'<div class="wrap content"><article class="prose">{body}</article>{side(rel, "More from Tripp")}</div>'
-           + faq_html(p["faq"]) + cta_band() + "</main>" + footer())
+           + page_reviews(slug) + faq_html(p["faq"]) + cta_band() + "</main>" + footer())
     write(slug + "/index.html", doc); pages.append((path, "0.9"))
 
 # ------------------------------------------------------------------ area pages
@@ -261,7 +278,7 @@ for slug, p in AREA_PAGES.items():
            + header() + '<main id="main">'
            + page_hero(crumbs, "Serving " + a["town"], p["h1"], p["answer"], a["img"], a["alt"])
            + f'<div class="wrap content"><article class="prose">{body}</article>{side(rel, "Services in " + a["town"])}</div>'
-           + faq_html(p["faq"]) + cta_band(f"Booking a magician in {a['town']}?") + "</main>" + footer())
+           + page_reviews(slug) + faq_html(p["faq"]) + cta_band(f"Booking a magician in {a['town']}?") + "</main>" + footer())
     write(slug + "/index.html", doc); pages.append((path, "0.8"))
 
 # ------------------------------------------------------------------ about
